@@ -1,0 +1,2209 @@
+{
+	"version": "1.0",
+	"modules": {
+		"fri_top": {
+			"proto_instances": {
+				"/AESL_inst_fri_top_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst_n"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fp254_mul_fu_5875/grp_fp254_mul_fu_5875_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fp254_mul_fu_5875/grp_mul_256_fu_60/grp_mul_256_fu_60_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fp254_mul_fu_5890/grp_fp254_mul_fu_5890_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fp254_mul_fu_5890/grp_mul_256_fu_60/grp_mul_256_fu_60_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fp254_mul_fu_5895/grp_fp254_mul_fu_5895_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fp254_mul_fu_5895/grp_mul_256_fu_60/grp_mul_256_fu_60_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fp254_mul_fu_5900/grp_fp254_mul_fu_5900_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fp254_mul_fu_5900/grp_mul_256_fu_60/grp_mul_256_fu_60_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FINAL_TRANSCRIPT_VITIS_LOOP_763_13_fu_1157/grp_fri_commit_Pipeline_FINAL_TRANSCRIPT_VITIS_LOOP_763_13_fu_1157_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R10_fu_1133/grp_fri_commit_Pipeline_FOLD_R10_fu_1133_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R10_fu_1133/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R10_fu_1133/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R10_fu_1133/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R11_fu_1141/grp_fri_commit_Pipeline_FOLD_R11_fu_1141_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R11_fu_1141/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R11_fu_1141/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R11_fu_1141/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R13_fu_1149/grp_fri_commit_Pipeline_FOLD_R13_fu_1149_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R13_fu_1149/grp_load_ddr_fu_82/grp_load_ddr_fu_82_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R13_fu_1149/grp_load_ddr_fu_92/grp_load_ddr_fu_92_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R13_fu_1149/grp_store_ddr_fu_142/grp_store_ddr_fu_142_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R1_fu_1061/grp_fri_commit_Pipeline_FOLD_R1_fu_1061_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R1_fu_1061/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R1_fu_1061/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R1_fu_1061/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R2_fu_1069/grp_fri_commit_Pipeline_FOLD_R2_fu_1069_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R2_fu_1069/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R2_fu_1069/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R2_fu_1069/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R3_fu_1077/grp_fri_commit_Pipeline_FOLD_R3_fu_1077_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R3_fu_1077/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R3_fu_1077/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R3_fu_1077/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R4_fu_1085/grp_fri_commit_Pipeline_FOLD_R4_fu_1085_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R4_fu_1085/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R4_fu_1085/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R4_fu_1085/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R5_fu_1093/grp_fri_commit_Pipeline_FOLD_R5_fu_1093_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R5_fu_1093/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R5_fu_1093/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R5_fu_1093/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R6_fu_1101/grp_fri_commit_Pipeline_FOLD_R6_fu_1101_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R6_fu_1101/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R6_fu_1101/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R6_fu_1101/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R7_fu_1109/grp_fri_commit_Pipeline_FOLD_R7_fu_1109_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R7_fu_1109/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R7_fu_1109/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R7_fu_1109/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R8_fu_1117/grp_fri_commit_Pipeline_FOLD_R8_fu_1117_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R8_fu_1117/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R8_fu_1117/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R8_fu_1117/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R9_fu_1125/grp_fri_commit_Pipeline_FOLD_R9_fu_1125_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R9_fu_1125/grp_load_ddr_fu_84/grp_load_ddr_fu_84_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R9_fu_1125/grp_load_ddr_fu_94/grp_load_ddr_fu_94_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_FOLD_R9_fu_1125/grp_store_ddr_fu_144/grp_store_ddr_fu_144_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_OUTPUT_FINAL_fu_1163/grp_fri_commit_Pipeline_OUTPUT_FINAL_fu_1163_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_Pipeline_OUTPUT_FINAL_fu_1163/grp_load_ddr_fu_71/grp_load_ddr_fu_71_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_fri_commit_fu_568_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_h_256b_fu_902/grp_KECCAK_f_v2_fu_30/grp_KECCAK_f_v2_fu_30_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_h_256b_fu_902/grp_h_256b_fu_902_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_h_512b_fu_951/grp_KECCAK_f_v2_fu_38/grp_KECCAK_f_v2_fu_38_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_h_512b_fu_951/grp_h_512b_fu_951_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_load_256_fu_1043/grp_load_256_fu_1043_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_load_ddr_fu_1013/grp_load_ddr_fu_1013_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_VITIS_LOOP_150_1_fu_675/grp_ntt_Pipeline_VITIS_LOOP_150_1_fu_675_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_VITIS_LOOP_157_2_fu_681/grp_ntt_Pipeline_VITIS_LOOP_157_2_fu_681_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_compute_phase_fu_990/grp_ntt_Pipeline_compute_phase_fu_990_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2894/grp_store_ddr_1_fu_2894_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2895/grp_store_ddr_1_fu_2895_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2907/grp_store_ddr_1_fu_2907_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2919/grp_store_ddr_1_fu_2919_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2931/grp_store_ddr_1_fu_2931_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2943/grp_store_ddr_1_fu_2943_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2955/grp_store_ddr_1_fu_2955_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2967/grp_store_ddr_1_fu_2967_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2979/grp_store_ddr_1_fu_2979_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_2991/grp_store_ddr_1_fu_2991_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3003/grp_store_ddr_1_fu_3003_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3015/grp_store_ddr_1_fu_3015_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3027/grp_store_ddr_1_fu_3027_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3039/grp_store_ddr_1_fu_3039_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3051/grp_store_ddr_1_fu_3051_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3063/grp_store_ddr_1_fu_3063_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3075/grp_store_ddr_1_fu_3075_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3087/grp_store_ddr_1_fu_3087_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3099/grp_store_ddr_1_fu_3099_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3111/grp_store_ddr_1_fu_3111_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3123/grp_store_ddr_1_fu_3123_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3135/grp_store_ddr_1_fu_3135_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3147/grp_store_ddr_1_fu_3147_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3159/grp_store_ddr_1_fu_3159_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3171/grp_store_ddr_1_fu_3171_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3183/grp_store_ddr_1_fu_3183_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3195/grp_store_ddr_1_fu_3195_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3207/grp_store_ddr_1_fu_3207_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3219/grp_store_ddr_1_fu_3219_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3231/grp_store_ddr_1_fu_3231_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3243/grp_store_ddr_1_fu_3243_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3255/grp_store_ddr_1_fu_3255_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3267/grp_store_ddr_1_fu_3267_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3279/grp_store_ddr_1_fu_3279_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3291/grp_store_ddr_1_fu_3291_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3303/grp_store_ddr_1_fu_3303_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3315/grp_store_ddr_1_fu_3315_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3327/grp_store_ddr_1_fu_3327_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3339/grp_store_ddr_1_fu_3339_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3351/grp_store_ddr_1_fu_3351_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3363/grp_store_ddr_1_fu_3363_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3375/grp_store_ddr_1_fu_3375_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3387/grp_store_ddr_1_fu_3387_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3399/grp_store_ddr_1_fu_3399_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3411/grp_store_ddr_1_fu_3411_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3423/grp_store_ddr_1_fu_3423_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3435/grp_store_ddr_1_fu_3435_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3447/grp_store_ddr_1_fu_3447_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3459/grp_store_ddr_1_fu_3459_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3471/grp_store_ddr_1_fu_3471_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3483/grp_store_ddr_1_fu_3483_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3495/grp_store_ddr_1_fu_3495_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3507/grp_store_ddr_1_fu_3507_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3519/grp_store_ddr_1_fu_3519_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3531/grp_store_ddr_1_fu_3531_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3543/grp_store_ddr_1_fu_3543_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3555/grp_store_ddr_1_fu_3555_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3567/grp_store_ddr_1_fu_3567_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3579/grp_store_ddr_1_fu_3579_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3591/grp_store_ddr_1_fu_3591_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3603/grp_store_ddr_1_fu_3603_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3615/grp_store_ddr_1_fu_3615_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3627/grp_store_ddr_1_fu_3627_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3639/grp_store_ddr_1_fu_3639_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3651/grp_store_ddr_1_fu_3651_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3663/grp_store_ddr_1_fu_3663_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3675/grp_store_ddr_1_fu_3675_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3687/grp_store_ddr_1_fu_3687_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3699/grp_store_ddr_1_fu_3699_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3711/grp_store_ddr_1_fu_3711_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3723/grp_store_ddr_1_fu_3723_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3735/grp_store_ddr_1_fu_3735_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3747/grp_store_ddr_1_fu_3747_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3759/grp_store_ddr_1_fu_3759_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3771/grp_store_ddr_1_fu_3771_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3783/grp_store_ddr_1_fu_3783_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3795/grp_store_ddr_1_fu_3795_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3807/grp_store_ddr_1_fu_3807_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3819/grp_store_ddr_1_fu_3819_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3831/grp_store_ddr_1_fu_3831_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3843/grp_store_ddr_1_fu_3843_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3855/grp_store_ddr_1_fu_3855_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3867/grp_store_ddr_1_fu_3867_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3879/grp_store_ddr_1_fu_3879_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3891/grp_store_ddr_1_fu_3891_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3903/grp_store_ddr_1_fu_3903_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3915/grp_store_ddr_1_fu_3915_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3927/grp_store_ddr_1_fu_3927_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3939/grp_store_ddr_1_fu_3939_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3951/grp_store_ddr_1_fu_3951_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3963/grp_store_ddr_1_fu_3963_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3975/grp_store_ddr_1_fu_3975_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3987/grp_store_ddr_1_fu_3987_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_3999/grp_store_ddr_1_fu_3999_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4011/grp_store_ddr_1_fu_4011_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4023/grp_store_ddr_1_fu_4023_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4035/grp_store_ddr_1_fu_4035_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4047/grp_store_ddr_1_fu_4047_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4059/grp_store_ddr_1_fu_4059_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4071/grp_store_ddr_1_fu_4071_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4083/grp_store_ddr_1_fu_4083_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4095/grp_store_ddr_1_fu_4095_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4107/grp_store_ddr_1_fu_4107_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4119/grp_store_ddr_1_fu_4119_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4131/grp_store_ddr_1_fu_4131_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4143/grp_store_ddr_1_fu_4143_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4155/grp_store_ddr_1_fu_4155_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4167/grp_store_ddr_1_fu_4167_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4179/grp_store_ddr_1_fu_4179_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4191/grp_store_ddr_1_fu_4191_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4203/grp_store_ddr_1_fu_4203_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4215/grp_store_ddr_1_fu_4215_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4227/grp_store_ddr_1_fu_4227_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4239/grp_store_ddr_1_fu_4239_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4251/grp_store_ddr_1_fu_4251_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4263/grp_store_ddr_1_fu_4263_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4275/grp_store_ddr_1_fu_4275_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4287/grp_store_ddr_1_fu_4287_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4299/grp_store_ddr_1_fu_4299_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4311/grp_store_ddr_1_fu_4311_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4323/grp_store_ddr_1_fu_4323_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4335/grp_store_ddr_1_fu_4335_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4347/grp_store_ddr_1_fu_4347_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4359/grp_store_ddr_1_fu_4359_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4371/grp_store_ddr_1_fu_4371_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4383/grp_store_ddr_1_fu_4383_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4395/grp_store_ddr_1_fu_4395_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_flush_batch_VITIS_LOOP_167_3_fu_814/grp_store_ddr_1_fu_4407/grp_store_ddr_1_fu_4407_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_read_data_fu_972/grp_load_ddr_2_fu_99/grp_load_ddr_2_fu_99_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_read_data_fu_972/grp_ntt_Pipeline_read_data_fu_972_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_read_row_fu_1005/grp_load_ddr_2_fu_68/grp_load_ddr_2_fu_68_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_read_row_fu_1005/grp_ntt_Pipeline_read_row_fu_1005_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_read_twid_fu_981/grp_load_ddr_2_fu_99/grp_load_ddr_2_fu_99_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_read_twid_fu_981/grp_ntt_Pipeline_read_twid_fu_981_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_write_phase_fu_996/grp_ntt_Pipeline_write_phase_fu_996_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_write_phase_fu_996/grp_store_ddr_1_fu_95/grp_store_ddr_1_fu_95_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_write_row_fu_1013/grp_ntt_Pipeline_write_row_fu_1013_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_Pipeline_write_row_fu_1013/grp_store_ddr_1_fu_91/grp_store_ddr_1_fu_91_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_ntt_fu_1003/grp_ntt_fu_1003_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_sha3Digest_fu_1051/grp_KECCAK_f_v2_fu_564/grp_KECCAK_f_v2_fu_564_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_sha3Digest_fu_1051/grp_sha3Digest_Pipeline_LOOP_GEN_FULL_MESSAGE_BLK_fu_524/grp_sha3Digest_Pipeline_LOOP_GEN_FULL_MESSAGE_BLK_fu_524_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_sha3Digest_fu_1051/grp_sha3Digest_Pipeline_LOOP_GEN_LAST_BLK_fu_482/grp_sha3Digest_Pipeline_LOOP_GEN_LAST_BLK_fu_482_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_sha3Digest_fu_1051/grp_sha3Digest_fu_1051_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_commit_fu_568/grp_store_256_fu_1034/grp_store_256_fu_1034_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_top_Pipeline_CALC_OFFSETS_fu_584/grp_fri_top_Pipeline_CALC_OFFSETS_fu_584_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_top_Pipeline_DERIVE_POS_fu_610/grp_fri_top_Pipeline_DERIVE_POS_fu_610_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_top_Pipeline_MERKLE_PATH_fu_675/grp_fri_top_Pipeline_MERKLE_PATH_fu_675_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_fri_top_Pipeline_MERKLE_PATH_fu_675/grp_load_256_fu_117/grp_load_256_fu_117_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				},
+				"grp_load_ddr_fu_666/grp_load_ddr_fu_666_activity": {
+					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
+					"ports": {
+						"AP_CLK": { "actual": "ap_clk"},
+						"AP_DONE": { "actual": "ap_done"},
+						"AP_READY": { "actual": "ap_ready"},
+						"AP_RESET": { "actual": "ap_rst"},
+						"AP_START": { "actual": "ap_start"}
+					}
+				}
+			}
+		}
+	}
+}

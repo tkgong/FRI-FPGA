@@ -1,0 +1,3 @@
+relativeroot=D:/FRI-FPGA/FASTAR/128bit/FASTAR-M/hls_component
+original_argv=-c --mode hls --config D:\FRI-FPGA\FASTAR\128bit\FASTAR-M\hls_component\hls_config.cfg --work_dir hls_component 
+

@@ -1,0 +1,179 @@
+<ENTRY>
+{
+ "thisFile": "D:/FASTAR\\FASTEST\\hls_component\\hls_component\\hls_component.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/17/26 20:15:30",
+ "timestampMillis": "1768698930599",
+ "buildStep": {
+  "cmdId": "9fe3b479-fb42-4516-ab76-c5891678421f",
+  "name": "vitis-run",
+  "logFile": "D:/FASTAR\\FASTEST\\hls_component\\hls_component\\logs\\hls_component.steps.log",
+  "commandLine": "C:/Xilinx/Vitis/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config D:\\FASTAR\\FASTEST\\hls_component\\hls_config.cfg --work_dir hls_component ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "D:\\FASTAR\\FASTEST\\hls_component\\hls_config.cfg",
+   "--work_dir",
+   "hls_component"
+  ],
+  "iniFiles": [],
+  "cwd": "D:\\FASTAR\\FASTEST\\hls_component"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/17/26 20:15:30",
+ "timestampMillis": "1768698930599",
+ "status": {
+  "cmdId": "9fe3b479-fb42-4516-ab76-c5891678421f",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/17/26 20:15:36",
+ "timestampMillis": "1768698936009",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "fri_top",
+     "file": "D:/FASTAR\\FASTEST\\hls_component\\hls_component\\fri_top.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "D:/FASTAR\\FASTEST\\hls_component\\defs.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\defs.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\eval.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\eval.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\fiat_shamir.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\fiat_shamir.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\fold.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\fold.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\fri.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\fri.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\fri_top.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\fri_top.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\hash.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\hash.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\inv_offsets.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\math.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\math.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\merkle.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\merkle.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\ntt_small.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\ntt_small.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\sha3.cpp",
+     "D:/FASTAR\\FASTEST\\hls_component\\sha3.h",
+     "D:/FASTAR\\FASTEST\\hls_component\\sha3.hpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/17/26 20:15:36",
+ "timestampMillis": "1768698936010",
+ "buildStep": {
+  "cmdId": "31e154e3-3ccc-4a4f-829a-faed55c5588c",
+  "name": "",
+  "logFile": "D:/FASTAR\\FASTEST\\hls_component\\hls_component\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "D:\\FASTAR\\FASTEST\\hls_component"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/17/26 20:15:36",
+ "timestampMillis": "1768698936010",
+ "status": {
+  "cmdId": "31e154e3-3ccc-4a4f-829a-faed55c5588c",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/17/26 20:15:50",
+ "timestampMillis": "1768698950775",
+ "status": {
+  "cmdId": "31e154e3-3ccc-4a4f-829a-faed55c5588c",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/17/26 20:15:50",
+ "timestampMillis": "1768698950896",
+ "status": {
+  "cmdId": "9fe3b479-fb42-4516-ab76-c5891678421f",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/17/26 20:15:50",
+ "timestampMillis": "1768698950897",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/17/26 20:15:50",
+ "timestampMillis": "1768698950897",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

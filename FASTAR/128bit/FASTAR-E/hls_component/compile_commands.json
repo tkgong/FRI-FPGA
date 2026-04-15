@@ -1,0 +1,145 @@
+[
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\ntt_small.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\ntt_small.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fiat_shamir.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fiat_shamir.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\math.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\math.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fold.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fold.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fri.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fri.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fri_top.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fri_top.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\merkle.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\merkle.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\sha3.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\sha3.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\defs.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\defs.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hash.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hash.cpp"
+  },
+  {
+    "directory": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fri_top",
+      "-c",
+      "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\eval.cpp"
+    ],
+    "file": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\eval.cpp"
+  }
+]

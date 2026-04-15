@@ -1,0 +1,244 @@
+#include "ap_int.h"
+#include "defs.h"
+#include <hls_stream.h>
+#include "eval.h"
+#include "math.h"
+#include "ntt_small.h"
+int bit_reverse(int x, int bits) {
+    #pragma HLS INLINE
+    int result = 0;
+    for (int i = 0; i < bits; i++) {
+        result = (result << 1) | (x & 1);
+        x >>= 1;
+    }
+    return result;
+}
+void butterfly_dif(
+    data_t a_in,
+    data_t b_in,
+    data_t twiddle,
+    data_t& a_out,
+    data_t& b_out
+) {
+#pragma HLS INLINE OFF 
+    a_out = fp254_add(a_in, b_in);
+    data_t diff;
+    diff = fp254_sub(a_in, b_in);
+    b_out= fp254_mul(diff, twiddle);
+}
+
+template<int STAGE, int N> // Stages for pt 2^N NTT
+void ntt_stage_radix2(
+    const data_t twiddles[N/2],
+    data_t in[N],
+    data_t out[N]
+){
+    #pragma HLS INLINE
+    constexpr int HALF = N >> (STAGE+1);
+    constexpr int NUM_GROUPS = 1<<STAGE;
+    constexpr int TW_STRIDE = 1<<STAGE;
+    constexpr int GROUP_SIZE = N/NUM_GROUPS;
+
+    data_t tw_local[HALF];
+
+    for(int i = 0; i< HALF; i++){
+        #pragma HLS PIPELINE II=1
+        tw_local[i] = twiddles[i*TW_STRIDE];
+    }
+       // Process all groups
+    for (int g = 0; g < NUM_GROUPS; g++) { 
+        int base_idx = g * GROUP_SIZE;
+        
+        // Compute butterflies
+        for (int i = 0; i < HALF; i++) {
+            #pragma HLS PIPELINE II=1
+            int idx_a = base_idx + i;
+            int idx_b = base_idx + i + HALF;
+            
+            data_t a = in[idx_a];
+            data_t b = in[idx_b];
+            data_t tw = tw_local[i];
+            
+            data_t a_out, b_out;
+            butterfly_dif(a, b, tw, a_out, b_out);
+            
+            out[idx_a] = a_out;
+            out[idx_b] = b_out;
+        }
+    }
+}
+
+void ntt_N1(
+    const data_t twiddles[N1/2],
+    data_t in[N1],
+    data_t out[N1]
+){
+    #pragma HLS INLINE OFF
+    data_t buf0[N1];
+    data_t buf1[N1];
+
+    ntt_stage_radix2<0,N1>(twiddles, in, buf0);
+    ntt_stage_radix2<1,N1>(twiddles, buf0, buf1);
+    ntt_stage_radix2<2,N1>(twiddles, buf1, buf0);
+    ntt_stage_radix2<3,N1>(twiddles, buf0, buf1);
+    ntt_stage_radix2<4,N1>(twiddles, buf1, buf0);
+    ntt_stage_radix2<5,N1>(twiddles, buf0, buf1);
+    ntt_stage_radix2<6,N1>(twiddles, buf1, buf0);
+    ntt_stage_radix2<7,N1>(twiddles, buf0, buf1);
+    ntt_stage_radix2<8,N1>(twiddles, buf1, buf0);
+    ntt_stage_radix2<9,N1>(twiddles, buf0, out);
+}
+
+void ntt_N2(
+    const data_t twiddles[N2/2],
+    data_t in[N2],
+    data_t out[N2]
+){
+    #pragma HLS INLINE OFF
+    data_t buf0[N2];
+    data_t buf1[N2];
+
+    ntt_stage_radix2<0,N2>(twiddles, in, buf0);
+    ntt_stage_radix2<1,N2>(twiddles, buf0, buf1);
+    ntt_stage_radix2<2,N2>(twiddles, buf1, buf0);
+    ntt_stage_radix2<3,N2>(twiddles, buf0, buf1);
+    ntt_stage_radix2<4,N2>(twiddles, buf1, buf0);
+    ntt_stage_radix2<5,N2>(twiddles, buf0, buf1);
+    ntt_stage_radix2<6,N2>(twiddles, buf1, buf0);
+    ntt_stage_radix2<7,N2>(twiddles, buf0, buf1);
+    ntt_stage_radix2<8,N2>(twiddles, buf1, buf0);
+    ntt_stage_radix2<9,N2>(twiddles, buf0, out);
+}
+
+
+#define BATCH_SIZE 128 // Fits in ZCU102/104 BRAM/URAM
+
+void ntt(
+    ap_uint<256> *twiddles_ddr,      // Pre-linearized on Host
+    hls::stream<data_t> &coef,
+    ap_uint<256> *intermediate_ddr,        // Replaces 'buf'
+    ap_uint<256> *evals_ddr,
+    int ddr_offset
+){
+    #pragma HLS INTERFACE m_axi port=twiddles_ddr      bundle=gmem0 offset=slave latency=32
+    #pragma HLS INTERFACE m_axi port=intermediate_ddr  bundle=gmem1 offset=slave latency=32
+    #pragma HLS INTERFACE m_axi port=evals_ddr         bundle=gmem2 offset=slave latency=32
+    static const data_t twiddles_N1[N1/2] = {};  // BRAM
+    static const data_t twiddles_N2[N2/2] = {};  // BRAM
+    #pragma HLS BIND_STORAGE variable=twiddles_N1 type=ram_2p impl=bram
+    #pragma HLS BIND_STORAGE variable=twiddles_N2 type=ram_2p impl=bram
+
+    // =========================================================================
+    // LOOP 1: COLUMN NTT (With Tiled Transpose Write)
+    // =========================================================================
+    column_ntt: for(int i_base = 0; i_base < N2; i_base += BATCH_SIZE) {
+        
+        data_t batch_buf[N1][BATCH_SIZE];
+        #pragma HLS BIND_STORAGE variable=batch_buf type=ram_2p impl=uram
+        #pragma HLS ARRAY_PARTITION variable=batch_buf dim=2 complete 
+
+        // 1. Fill Buffer (Vertical)
+        fill_batch: for(int ii = 0; ii < BATCH_SIZE; ii++) {
+            if (i_base + ii < N2) {
+                data_t col_in[N1];
+                data_t col_out[N1];
+                
+                for(int j = 0; j < N1; j++) {
+                    #pragma HLS PIPELINE II=1
+                    col_in[j] = coef.read();
+                }
+                
+                ntt_N1(twiddles_N1, col_in, col_out); 
+                
+                for(int k0 = 0; k0 < N1; k0++){
+                    #pragma HLS PIPELINE II=1
+                    int br_k0 = bit_reverse(k0, LOG_N1);
+                    batch_buf[k0][ii] = col_out[br_k0];
+                }
+            }
+        }
+
+        // 2. Flush to DDR (Horizontal/Row Write)
+        // This effectively TRANSPOSES the matrix in DDR.
+        // DDR is now organized as [Row 0][Row 1][Row 2]...
+        flush_batch: for(int k0 = 0; k0 < N1; k0++) {
+            for(int ii = 0; ii < BATCH_SIZE; ii++) {
+                #pragma HLS PIPELINE II=1
+                if (i_base + ii < N2) {
+                    int ddr_addr = (k0 * N2) + (i_base + ii);
+                    intermediate_ddr[ddr_addr] = batch_buf[k0][ii];
+                }
+            }
+        }
+    }
+    
+  
+// =========================================================================
+    // LOOP 2: TWIDDLE MULT (Hardware Split Strategy)
+    // =========================================================================
+    // We process one row (1024 elements) at a time using local BRAM.
+    // This isolates the Math logic from the DDR latency.
+    
+    twiddle_mult_outer: for(int k0 = 0; k0 < N1; k0++){
+        
+        // 1. Define Local Caches (16KB each - Fits easily in URAM/BRAM)
+        data_t data_cache[N2];
+        data_t twid_cache[N2];
+        #pragma HLS BIND_STORAGE variable=data_cache type=ram_2p
+        #pragma HLS BIND_STORAGE variable=twid_cache type=ram_2p 
+
+        // 2. LOAD PHASE: Burst Read from DDR to BRAM
+        // Timing Path: DDR -> BRAM (Fast enough for 10ns)
+        read_phase: for(int n0 = 0; n0 < N2; n0++){
+            #pragma HLS PIPELINE II=1
+            int idx = k0 * N2 + n0;
+            data_cache[n0] = intermediate_ddr[idx];
+            twid_cache[n0] = twiddles_ddr[idx];
+        }
+
+        // 3. COMPUTE PHASE: BRAM to BRAM
+        // Timing Path: BRAM -> Multiplier -> BRAM
+        // Since BRAM access is ~1ns, the 6.3ns multiplier fits easily in 10ns.
+        compute_phase: for(int n0 = 0; n0 < N2; n0++){
+            #pragma HLS PIPELINE II=1
+            data_t v = data_cache[n0];
+            data_t t = twid_cache[n0];
+            data_cache[n0]=fp254_mul(v, t);
+        }
+
+        // 4. STORE PHASE: Burst Write from BRAM to DDR
+        // Timing Path: BRAM -> DDR (Fast enough for 10ns)
+        write_phase: for(int n0 = 0; n0 < N2; n0++){
+             #pragma HLS PIPELINE II=1
+             int idx = k0 * N2 + n0;
+             intermediate_ddr[idx] = data_cache[n0];
+        }
+    }
+    // =========================================================================
+    // LOOP 3: ROW NTT (Isolated)
+    // =========================================================================
+    row_ntt: for(int k0 = 0; k0 < N1; k0++){
+        
+        data_t row_buf[N2];
+        #pragma HLS BIND_STORAGE variable=row_buf type=ram_2p impl=uram
+        
+        // 1. Burst Read Row from DDR
+        read_row: for(int n0 = 0; n0 < N2; n0++){
+            #pragma HLS PIPELINE II=11
+            int lin_idx = k0 * N2 + n0;
+            row_buf[n0] = intermediate_ddr[lin_idx];
+        }
+
+        // 2. Compute
+        data_t row_out[N2];
+        ntt_N2(twiddles_N2, row_buf, row_out);
+
+        // 3. Burst Write Row to DDR (Output)
+        write_row: for(int k1 = 0; k1 < N2; k1++){
+            #pragma HLS PIPELINE II=1
+            int br_k1 = bit_reverse(k1, LOG_N2);
+            int out_idx = ddr_offset + (k0 * N2 + k1);
+            evals_ddr[out_idx] = row_out[br_k1];
+        }
+    }
+}

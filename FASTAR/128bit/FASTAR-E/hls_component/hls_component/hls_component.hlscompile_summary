@@ -1,0 +1,271 @@
+<ENTRY>
+{
+ "thisFile": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\hls_component.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "04/11/26 19:59:34",
+ "timestampMillis": "1775951974444",
+ "buildStep": {
+  "cmdId": "f7407ae5-0783-4c7c-b1d3-6f4a09833a79",
+  "name": "v++",
+  "logFile": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\logs\\hls_component.steps.log",
+  "commandLine": "C:/Xilinx/Vitis/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_config.cfg --work_dir hls_component ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_config.cfg",
+   "--work_dir",
+   "hls_component"
+  ],
+  "iniFiles": [
+   {
+    "path": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_config.cfg",
+    "content": "part=xcku9p-ffve900-2-i\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nsyn.file=./defs.cpp\nsyn.file=./defs.h\nsyn.file=./eval.cpp\nsyn.file=./eval.h\nsyn.file=./fiat_shamir.cpp\nsyn.file=./fiat_shamir.h\nsyn.file=./fold.cpp\nsyn.file=./fold.h\nsyn.file=./fri.cpp\nsyn.file=./fri.h\nsyn.file=./fri_top.cpp\nsyn.file=./fri_top.h\nsyn.file=./hash.cpp\nsyn.file=./hash.h\nsyn.file=./inv_offsets.h\nsyn.file=./math.cpp\nsyn.file=./math.h\nsyn.file=./merkle.cpp\nsyn.file=./merkle.h\nsyn.file=./ntt_small.cpp\nsyn.file=./ntt_small.h\nsyn.file=./sha3.cpp\nsyn.file=./sha3.h\nsyn.file=./sha3.hpp\nsyn.file=./twiddles_N.h\nsyn.file=./twiddles_N1.h\nsyn.file=./twiddles_N2.h\nsyn.top=fri_top\nclock=15ns"
+   }
+  ],
+  "cwd": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 19:59:34",
+ "timestampMillis": "1775951974444",
+ "status": {
+  "cmdId": "f7407ae5-0783-4c7c-b1d3-6f4a09833a79",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "04/11/26 19:59:45",
+ "timestampMillis": "1775951985946",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "fri_top",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\defs.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\defs.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\eval.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\eval.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fiat_shamir.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fiat_shamir.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fold.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fold.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fri.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fri.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fri_top.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\fri_top.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hash.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hash.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\inv_offsets.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\math.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\math.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\merkle.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\merkle.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\ntt_small.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\ntt_small.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\sha3.cpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\sha3.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\sha3.hpp",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\twiddles_N.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\twiddles_N1.h",
+     "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\twiddles_N2.h"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "04/11/26 19:59:45",
+ "timestampMillis": "1775951985947",
+ "buildStep": {
+  "cmdId": "21a1f42b-0ca2-4a4d-8a4a-9e60a51bbf56",
+  "name": "",
+  "logFile": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "D:\\FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 19:59:45",
+ "timestampMillis": "1775951985948",
+ "status": {
+  "cmdId": "21a1f42b-0ca2-4a4d-8a4a-9e60a51bbf56",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 19:59:45",
+ "timestampMillis": "1775951985948",
+ "report": {
+  "path": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 19:59:45",
+ "timestampMillis": "1775951985948",
+ "report": {
+  "path": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 19:59:45",
+ "timestampMillis": "1775951985948",
+ "report": {
+  "path": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 20:10:03",
+ "timestampMillis": "1775952603228",
+ "report": {
+  "path": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 20:10:03",
+ "timestampMillis": "1775952603229",
+ "report": {
+  "path": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 20:10:03",
+ "timestampMillis": "1775952603229",
+ "report": {
+  "path": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 20:10:03",
+ "timestampMillis": "1775952603229",
+ "status": {
+  "cmdId": "21a1f42b-0ca2-4a4d-8a4a-9e60a51bbf56",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 20:10:03",
+ "timestampMillis": "1775952603663",
+ "status": {
+  "cmdId": "f7407ae5-0783-4c7c-b1d3-6f4a09833a79",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 20:10:03",
+ "timestampMillis": "1775952603683",
+ "report": {
+  "path": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\reports\\v++_compile_hls_component_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 20:10:03",
+ "timestampMillis": "1775952603683",
+ "report": {
+  "path": "D:/FRI-FPGA\\FASTAR\\128bit\\FASTAR-E\\hls_component\\hls_component\\reports\\.db\\v++_compile_hls_component_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

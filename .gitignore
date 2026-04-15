@@ -1,0 +1,14 @@
+# Rust build artifacts
+sw_bench/rust-fri/target/
+
+# Generated HLS / Vivado outputs
+FASTAR/**/hls_component/hls_component/hls/.autopilot/
+FASTAR/**/hls_component/hls_component/hls/impl/
+FASTAR/**/hls_component/hls_component/hls/syn/
+FASTAR/**/hls_component/hls_component/hls/sim/
+
+# Tool junk
+.Xil/
+*.jou
+*.log
+*.str
